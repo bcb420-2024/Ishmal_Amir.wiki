@@ -1,5 +1,4 @@
-# Who Am I?
-Welcome to Ishmal's Wiki! Here is where you can find my course journals and more. I am a fifth year Biology and Psychology double major. I'm really interested in genetics, and I'm looking forward to learning more about bioinformatics!
+My name is Ishmal Amir, and I am a fifth year Biology and Psychology double major. Welcome to my Wiki! I've taken many Genetics (and Biology, of course!) courses before, however this is only my second Bioinformatics course. I'm actually taking this course along with another bioinformatics course this semester, but that one uses Python. It's really cool to learn two languages at once! I'm excited to learn more in this course and develop my journal.
 
 ## Links
 [Course Journals](https://github.com/bcb420-2024/Ishmal_Amir/wiki/Journals)
