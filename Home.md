@@ -5,7 +5,7 @@ Welcome to Ishmal's Wiki! Here is where you can find my course journals and more
 [Course Journals](https://github.com/bcb420-2024/Ishmal_Amir/wiki/Journals)
 This is a link to all my course journals, including homework and assignments.
 
-[Assignments](
+[Assignments](https://github.com/bcb420-2024/Ishmal_Amir/wiki/Assignments)
 This a link to view the folders for all the files related to the actual content of my assignments. 
 
 ## Contact
