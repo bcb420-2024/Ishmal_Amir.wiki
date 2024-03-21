@@ -10,4 +10,4 @@ This a link to view the folders for all the files related to the actual content 
 
 ## Contact
 To connect, feel free to email me at: ishmal.amir@mail.utoronto.ca!
-I'm also available on LinkedIn at Ishmal Amir. 
+I'm also available on LinkedIn at [Ishmal Amir](https://ca.linkedin.com/in/ishmalamir). 
