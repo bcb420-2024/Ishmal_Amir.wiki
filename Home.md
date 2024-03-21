@@ -1,3 +1,4 @@
+## Welcome!
 My name is Ishmal Amir, and I am a fifth year Biology and Psychology double major. Welcome to my Wiki! I've taken many Genetics (and Biology, of course!) courses before, however this is only my second Bioinformatics course. I'm actually taking this course along with another bioinformatics course this semester, but that one uses Python. It's really cool to learn two languages at once! I'm excited to learn more in this course and develop my journal.
 
 ## Links
