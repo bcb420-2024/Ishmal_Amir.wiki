@@ -5,7 +5,7 @@ Here is where I will link all my course journal entries for easy access!
 
 [1.2: Docker](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.2:-Docker)
 
-[1.3: Docker Image & Container](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.3:-Docker-Image-&-Container)
+[1.3: Docker Image & Container (Homework Assignment)](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.3:-Docker-Image-&-Container-(Homework-Assignment))
 
 ## Assignment 1
 2.1: Data Set Selection 
