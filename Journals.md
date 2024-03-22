@@ -6,3 +6,19 @@ Here is where I will link all my course journal entries for easy access!
 [1.2: Docker](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.2:-Docker)
 
 [1.3: Docker Image & Container](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.3:-Docker-Image-&-Container)
+
+## Assignment 1
+2.1: Data Set Selection 
+2.2: Assignment 1 Journal Entry
+
+## Homework Assignments 
+3.1: Annotation Sources
+3.2: G:Profiler
+3.3: GSEA 
+
+## Assignment 2
+4.1 Assignment 2 Journal Entry
+
+## Assignment 3
+5.1 Assignment 3 Journal Entry
+
