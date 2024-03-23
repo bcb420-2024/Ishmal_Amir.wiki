@@ -20,7 +20,7 @@ Here is where I will link all my course journal entries for easy access!
 3.3: GSEA 
 
 ## Assignment 2
-4.1 Assignment 2 Journal Entry
+[4.1: Assignment 4 Journal Entry](https://github.com/bcb420-2024/Ishmal_Amir/wiki/4.1:-Assignment-2-Journal-Entry)
 
 ## Assignment 3
 5.1 Assignment 3 Journal Entry
