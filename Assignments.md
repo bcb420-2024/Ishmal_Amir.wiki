@@ -4,4 +4,4 @@ Here is a link to all the folders related to each of the three assignments in th
 
 ## Assignment 2
 
-## Assignment 3
+### [Assignment 3](https://github.com/bcb420-2024/Ishmal_Amir/tree/main/A3)
