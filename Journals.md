@@ -13,7 +13,9 @@ Here is where I will link all my course journal entries for easy access!
 2.2: Assignment 1 Journal Entry
 
 ## Homework Assignments 
-3.1: Annotation Sources
+[3.1: Annotation Sources Journal Entry](https://github.com/bcb420-2024/Ishmal_Amir/wiki/3.1:-Annotation-Sources-Journal-Entry)
+
+[3.2: Annotation-Sources: Human Phenotype Ontology (HPO)](https://github.com/bcb420-2024/Ishmal_Amir/wiki/3.2:-Annotation-Sources:-Human-Phenotype-Ontology-(HPO))
 
 3.2: G:Profiler
 
