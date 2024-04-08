@@ -8,7 +8,7 @@ Here is where I will link all my course journal entries for easy access!
 [1.3: Docker Image & Container (Homework Assignment)](https://github.com/bcb420-2024/Ishmal_Amir/wiki/1.3:-Docker-Image-&-Container-(Homework-Assignment))
 
 ## Assignment 1
-2.1: Data Set Selection 
+[2.1: Data Set Selection](https://github.com/bcb420-2024/Ishmal_Amir/wiki/2.1:-Data-Set-Selection) 
 
 2.2: Assignment 1 Journal Entry
 
